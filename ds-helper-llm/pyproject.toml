@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "ds-helper-llm"
+version = "0.1.0"
+description = "Local Gradio UI that explains, debugs, and optimizes data science code with a Hugging Face model."
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+gradio = "4.31.3"
+transformers = "4.39.3"
+torch = "2.1.2"
+sentencepiece = "0.1.99"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.3.0"
+ruff = "^0.4.2"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
